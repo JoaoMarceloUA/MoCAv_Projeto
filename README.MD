@@ -17,10 +17,13 @@ de difusão de calor com a superficie de cima com convecção térmica(condicao 
 isoladas termicamente(condicao fronteira de Dirichlet).
 
 ## Como executar
+Deve ser executado o ficheiro dados.mlx para criação do espaço de variáveis
+    propriedades_gelo_agua.mat
 Executar os ficheiros individualmente...
-    1.FEM_3D_cube_Implementation.mlx
-Executa o modelo base FEM usado
-    2.FFT_implementation_on_surface_heating.mlx
-Executa a analise por transformadas de Fourier(FFT) da influencia 
-de um vento oscilante sobre a superficie com conveccao termica
-    3..................
+    Criação da malha tridimensional e uso de elementos finitos:
+        1.FEM_Cubo_3D_.mlx
+        2.FEM_3D_Cubo_gelo_completo.mlx
+    Aplicação de FFT:
+        3.FFT_Perturbacao_oscilatoria.mlx
+    Monte Carlo e indíce de Sobol:
+        4.Modelo_Gelo_MonteCarlo_Sobol.mlx
